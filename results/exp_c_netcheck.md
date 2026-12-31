@@ -1,12 +1,12 @@
-# 实验 C：DevTools 请求与会话 元数据脱敏对比
+# Experiment C · Request and conversation metadata
 
-- A（Pro 5×）数据源：`A_req.json, A_resp.txt`
-- B（Plus）数据源：`B_resp.txt`
-- 脱敏说明：仅提取模型/档位/路由/限额/状态白名单字段，已自动丢弃全部 Headers、Cookies、Token、会话/消息/用户 ID 及对话正文。
+The two saved conversations cover different prompts. For account A (Pro 5×), the comparison includes the request and response for round 2, prompt 3. For account B (Plus), only the response for round 2, prompt 2 was available. Its number sequence differs from the one in the collection log. See the [message-level comparison](message-labels.csv).
 
-## 1. A 与 B 存在差异的字段
+The tables include selected fields for model labels, effort, routing, limits and status. Headers, cookies, credentials, identifiers and conversation text are excluded. A dash means the field was unavailable.
 
-| 字段路径 | A（Pro 5×） | B（Plus） |
+## Fields that differ or appear in only one capture
+
+| Field | A (Pro 5×) | B (Plus) |
 |---|---|---|
 | `req.conversation_origin` | `"tpp"` | `-` |
 | `req.is_do_not_remember` | `false` | `-` |
@@ -23,9 +23,9 @@
 | `resp.messages[].metadata.reasoning_recap_type` | `"collapse"` | `-` |
 | `resp.messages[].metadata.reasoning_status` | `"is_reasoning", "reasoning_ended"` | `"is_reasoning"` |
 
-## 2. A 与 B 完全一致的字段
+## Fields with matching values
 
-| 字段路径 | 共同取值 |
+| Field | Shared value |
 |---|---|
 | `resp.async_status` | `null` |
 | `resp.conversation_origin` | `"tpp"` |
@@ -40,4 +40,4 @@
 | `resp.messages[].metadata.thinking_effort` | `"extended"` |
 | `resp.messages[].status` | `"finished_successfully"` |
 
-缺失字段不代表两边取值不同。会话标签只能说明客户端可见的记录，不能确定实际执行模型。 本表比较的是不同题的会话字段。B 没有请求体，且其数字与采集稿不一致。详见 [逐条复核](message-labels.csv)。
+Both responses carry the same Astra label and effort setting. The missing Plus request prevents a comparison of outgoing requests. The visible labels alone cannot identify which model generated the answer.

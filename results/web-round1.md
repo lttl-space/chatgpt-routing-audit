@@ -1,14 +1,18 @@
-# 双账号指纹对照 · 第 1 轮
+# Round 1 · Paired web results
 
-2026-12-31，Chrome 网页版，两个独立配置文件。A 为 Pro（用户说明为 5×），B 为 Plus。普通新聊天各三次，界面均显示 GPT-6.3 Astra 高。顺序 AB、BA、AB。沿用 API 校准第一轮的英语、法语、俄语题。临时聊天未显示完整型号，实际采样使用普通新聊天，未统一记忆、插件、自定义指令及浏览器扩展。第一对后电脑控制连接中断后恢复，采集助手时间不能用作推理耗时。没有重抽。API 来源为此前的默认推理配置，非同时段同档位对照。
+On December 31, 2026, I used separate Chrome profiles for account A (Pro 5×) and account B (Plus). Both showed GPT-6.3 Astra High. I reused the English, French and Russian prompts from [API calibration](round1-report.md), alternating the order of the accounts across prompts (AB, BA, AB). I started a fresh chat for every reply and kept the first answer each time.
 
-| 组别 | 三条合并首选 | 库内分值 | Astra 6.3 排名 | Luna 5.6 排名 |
+Temporary Chat did not display the full model name, so I used standard chats. Memory, custom instructions, plugins and browser extensions varied between profiles. A connection to the automation tool dropped after the first pair and later resumed. Its timestamps cannot be used to measure reasoning time. The API reference runs took place earlier with default reasoning settings.
+
+| Sample | Closest match across three replies | Reference score | Astra rank | Luna rank |
 |---|---|---:|---:|---:|
 | A-1 Pro | GPT-5.6 Luna | 99.980% | 45 | 1 |
 | B-1 Plus | GPT-6.3 Astra | 94.739% | 1 | 40 |
-| API-12 请求 GPT-6.3 Astra | GPT-6.3 Astra | 98.271% | 1 | 33 |
-| API-10 请求 GPT-5.6 Luna | GPT-5.6 Luna | 99.9998% | 42 | 1 |
+| API-12 requested GPT-6.3 Astra | GPT-6.3 Astra | 98.271% | 1 | 33 |
+| API-10 requested GPT-5.6 Luna | GPT-5.6 Luna | 99.9998% | 42 | 1 |
 
-Pro 逐条原始整数数为 304、299、330，Plus 为 304、299、329。评分器两边均使用 304、299、329。Pro 第三条仅保留前 329 个数重新计算，首选不变。分别去掉任意一题也不改变双方首选。所有组合共享原始数据，仅作稳健性检查。详见 web-round1.csv。评分器 lmfpd 0.4.0，参考库记录见 bank.txt。
+## Sensitivity checks
 
-本轮在数字选择任务上出现账号间分类差异。单个账号各一轮，无法估计持续性、区分套餐与账号效应，亦不能确定后台服务型号、意图或通用能力。库内分值不能解释成路由概率。下一步用未使用过的新题分日盲测并固定个性化条件，另行测试实际关心的任务。分享前仅选脱敏数据。
+The Pro replies contained 304, 299 and 330 integers. The Plus replies contained 304, 299 and 329. The scorer used 304, 299 and 329 integers for both accounts. Trimming the last Pro reply to 329 integers manually left the ranking unchanged. Dropping any one prompt also left each account's top match unchanged. The [subset rankings](web-round1.csv) reuse the same replies.
+
+I used lmfpd 0.4.0 with the [pinned reference snapshot](../bank.txt). The scores describe similarity within the reference set. They cannot establish routing probabilities, intent or general model quality. A stronger follow-up would use fresh prompts on multiple days, hold personalization settings constant, blind the scoring and include tasks representative of typical use.

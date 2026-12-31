@@ -1,4 +1,4 @@
-# Public discussion · 公开讨论
+# Public discussion
 
 These posts explain what prompted the test. They do not independently verify the backend for either account. Dates are UTC.
 
@@ -15,4 +15,4 @@ These posts explain what prompted the test. They do not independently verify the
 - [Reddit · Business seats](https://www.reddit.com/r/codex/comments/1yv79at/silent_peraccount_codex_degradation_has_now/)
 - [Enjoy Agentic Industries · Review of the evidence](https://enjoy.dev/blog/codex-luna-instead-of-astra/) and [Pasquale Pillitteri · Coverage of user allegations](https://pasqualepillitteri.it/en/news/44645/codex-pro-users-accuse-openai-luna-instead-of-astra)
 
-Tibo 解释了标题、进度提示等后台任务，也回应了 Tim Sweeney。公开讨论说明用户已经提出问题，不能据此认定 OpenAI 承认切换了正文模型，或断言额度重置与测试结果有因果关系。
+The discussion establishes that users raised these concerns. It does not establish a link between quota resets and the results in this study.

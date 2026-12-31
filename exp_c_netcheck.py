@@ -263,30 +263,30 @@ def analyze_and_write() -> dict[str, Any]:
     OUT_JSON.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf8")
 
     md = [
-        "# 实验 C：DevTools 网络请求与 SSE 元数据脱敏对比",
+        "# Experiment C · Request and conversation metadata",
         "",
-        f"- 生成时间（UTC）：`{summary['generated_utc']}`",
-        f"- A（Pro 5×）数据源：`{a['sources']}`（SSE 事件数 `{a['sse_stats'].get('json_events', 0)}`）",
-        f"- B（Plus）数据源：`{b['sources']}`（SSE 事件数 `{b['sse_stats'].get('json_events', 0)}`）",
-        "- 脱敏说明：仅提取模型/档位/路由/限额/状态白名单字段，已自动丢弃全部 Headers、Cookies、Token、会话/消息/用户 ID 及对话正文。",
+        f"- Generated at `{summary['generated_utc']}` UTC",
+        f"- A (Pro 5×) uses `{a['sources']}` with `{a['sse_stats'].get('json_events', 0)}` JSON events.",
+        f"- B (Plus) uses `{b['sources']}` with `{b['sse_stats'].get('json_events', 0)}` JSON events.",
+        "- Only selected metadata fields are shown. The report excludes headers, cookies, credentials, conversation and message IDs, user IDs and message text.",
         "",
-        "## 1. A 与 B 存在差异的字段",
+        "## Fields that differ or appear in only one capture",
         "",
-        "| 字段路径 | A（Pro 5×） | B（Plus） |",
+        "| Field | A (Pro 5×) | B (Plus) |",
         "|---|---|---|",
     ]
     if diffs:
         for k, va, vb in diffs:
             md.append(f"| `{k}` | `{', '.join(va) or '-'}` | `{', '.join(vb) or '-'}` |")
     else:
-        md.append("| *(无差异字段，或尚未放入 A/B 文件)* | - | - |")
+        md.append("| *(No differences or missing captures)* | - | - |")
 
     md.extend(
         [
             "",
-            "## 2. A 与 B 完全一致的字段",
+            "## Fields with matching values",
             "",
-            "| 字段路径 | 共同取值 |",
+            "| Field | Shared value |",
             "|---|---|",
         ]
     )
@@ -294,12 +294,12 @@ def analyze_and_write() -> dict[str, Any]:
         for k, va, _ in same:
             md.append(f"| `{k}` | `{', '.join(va) or '-'}` |")
     else:
-        md.append("| *(暂无)* | - |")
+        md.append("| *(No matches)* | - |")
 
     md.extend(
         [
             "",
-            "缺失字段不代表两边取值不同。会话标签只能说明客户端可见的记录，不能确定实际执行模型。",
+            "A dash indicates a missing field. The visible model labels alone cannot identify which model generated a reply.",
         ]
     )
     OUT_MD.write_text("\n".join(md), encoding="utf8")

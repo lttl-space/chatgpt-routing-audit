@@ -1,12 +1,18 @@
-# Dubias 官方 API 校准 · 第 1 轮
+# Round 1 · API calibration
 
-2026-12-31，固定参考库 2026-12-30T05:56:00.421Z，lmfpd 0.4.0。对照为官方 API 请求型号，版本日期后缀按所属型号计，未独立验证服务端权重。实验采用默认推理参数、无工具、每次最多 4096 输出 token。12 个型号共用同一套三条挑战。原始记录 36 条，均 completed，续跑日志覆盖后 19 条。输入 7,863、输出 50,608 token。
+On December 31, 2026, I sent the same three prompts to 12 models through the OpenAI API. I used default reasoning settings, disabled tools and capped output at 4,096 tokens per request. All 36 requests completed, using 7,863 input tokens and 50,608 output tokens. The log from the resumed session covers the last 19 requests.
 
-## 结果
+I scored the replies with lmfpd 0.4.0 and the [reference snapshot](../bank.txt) dated 2026-12-30T05:56:00.421Z. I compared each prediction with the requested model label, grouping dated versions with their base model. I had no independent way to verify the model weights used by the server.
 
-以三条合并后的第一候选为主要指标，12/12 命中。逐条排名为 35/36，各取两条的全部组合为 36/36。后两项仅作敏感性分析，组合共享底层回复，不能合计为独立试验。GPT-5.4 第一条单测首选 deepseek-v4.1-flash-1017，目标第 7；其余六种子集均命中。三条合并后库内概率 99.39%。本轮不能估计各型号稳定误判率，也无法判断网页端实际路由。
+## Results
 
-| 请求型号 | 三条合并第一候选 | 第二候选 | 库内概率 |
+The requested model ranked first for all 12 groups of three replies. It also ranked first in 35 of 36 individual replies and all 36 two-reply combinations. These checks reuse the same replies, so the counts cannot be pooled as independent trials.
+
+The one miss was the first GPT-5.4 reply. The classifier ranked `deepseek-v4.1-flash-1017` first and GPT-5.4 seventh. GPT-5.4 ranked first in the other six subsets, with a score of 99.39% for the full group. See [all subset rankings](round1-subsets.csv).
+
+This calibration is too small to estimate per-model error rates. It cannot establish how the web app routed a specific request.
+
+| Requested model | Closest match across three replies | Runner-up | Reference score |
 |---|---|---|---|
 | gpt-6.3-astra | gpt-6.3-astra | gpt-6-astra/6.1-sol | 98.271% |
 | gpt-5.4 | gpt-5.4 | kimi-k3.1-pro | 99.391% |

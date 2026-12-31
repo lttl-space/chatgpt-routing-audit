@@ -186,16 +186,16 @@ def generate_report(detector=None, plan=None, bank_lines=None) -> tuple[int, int
         w.writerows(csv_rows)
 
     md_lines = [
-        "# 实验 C：同账号横向模型/档位 & 跨端换网对照报告",
+        "# Experiment C · Comparing settings on one account",
         "",
-        f"- 统计生成时间（UTC）：`{now()}`",
-        f"- 参考库快照：`{bank_lines[0]}`（SHA256 `{bank_lines[1][:16]}...`），评分器 `lmfpd 0.4.0`",
-        f"- 起始题轮：`plan.json` 第 `{cfg['start_round']}` 轮（与主双账号实验 1–20 轮完全隔离）",
-        f"- 固定环境说明：{cfg.get('environment', '-')}",
+        f"- Generated at `{now()}` UTC",
+        f"- Reference snapshot `{bank_lines[0]}` (SHA-256 `{bank_lines[1][:16]}...`), scored with `lmfpd 0.4.0`",
+        f"- Starting round in `plan.json` is `{cfg['start_round']}`.",
+        f"- Test conditions — {cfg.get('environment', '-')}",
         "",
-        "## 三题合并结果",
+        "## Results by group",
         "",
-        "| 条件（账号 · 模型/档位 · 端/网络） | 轮次 | 三题合并首选 | 库内概率 | Astra 6.3 排名 | Luna 5.6 排名 | 空行分块 | 界面思考秒数 | DevTools Slug |",
+        "| Setting | Round | Closest match across three replies | Reference score | Astra rank | Luna rank | Replies with blank lines | Timing observations | Model labels in DevTools |",
         "|---|---:|---|---:|---:|---:|---|---|---|",
     ]
     for r in merged_rows:
@@ -204,13 +204,13 @@ def generate_report(detector=None, plan=None, bank_lines=None) -> tuple[int, int
             f"| `{r[0]}` | {r[1]} | **`{r[4]}`** | {prob_txt} | {r[9]} | {r[10]} | `{r[12]}` | `{r[13]}` | `{r[14]}` |"
         )
     if not merged_rows:
-        md_lines.append("| *(尚无完整三题组)* | - | - | - | - | - | - | - | - |")
+        md_lines.append("| *(No complete groups yet)* | - | - | - | - | - | - | - | - |")
 
     md_lines.extend(
         [
             "",
-            "各条件仅一组三题。差异可用于设计后续复测，不能据此识别后台策略或归因于网络、客户端或账号。",
-            "- 完整单题与合并数据见 `exp_c_matrix.csv`（不含备注原文及任何隐私信息）。",
+            "These comparisons cannot isolate the effect of a network, client, account or routing policy.",
+            "See the [individual and grouped rankings](exp_c_matrix.csv). The export omits private notes.",
             "",
         ]
     )

@@ -346,17 +346,17 @@ def generate_report(detector, plan: list, bank_lines: list[str]) -> None:
         w.writerows(csv_rows)
 
     md_lines = [
-        "# 实验 A：官方 API 推理档位敏感性校准报告",
+        "# Experiment A · Reasoning effort and model fingerprints",
         "",
-        f"- 统计生成时间（UTC）：`{now()}`",
-        f"- 参考库快照：`{bank_lines[0]}`（SHA256 `{bank_lines[1][:16]}...`），评分器 `lmfpd 0.4.0`",
-        f"- 测试轮次：`plan.json` 第 `{cfg['round']}` 轮，参数 `store=False`，无工具，`max_output_tokens={cfg['max_output_tokens']}`",
-        f"- 样本完成度：已完成 `{sum(len(v) for v in groups.values())}` / `{len(build_schedule(cfg, plan))}` 条（缺失 `{len(missing)}` 条）",
-        f"- 累计 Token：输入 `{total_in:,}`，输出 `{total_out:,}`（其中 reasoning `{total_reas:,}`）",
+        f"- Generated at `{now()}` UTC",
+        f"- Reference snapshot `{bank_lines[0]}` (SHA-256 `{bank_lines[1][:16]}...`), scored with `lmfpd 0.4.0`",
+        f"- Round `{cfg['round']}` of `plan.json` with `store=False`, no tools and `max_output_tokens={cfg['max_output_tokens']}`",
+        f"- Recorded `{sum(len(v) for v in groups.values())}` of `{len(build_schedule(cfg, plan))}` requests (`{len(missing)}` missing)",
+        f"- Token counts include `{total_in:,}` input and `{total_out:,}` output tokens, including `{total_reas:,}` reasoning tokens",
         "",
-        "## 三题合并主结果",
+        "## Results by group",
         "",
-        "| 请求型号 | 推理档位 | 三题合并首选 | 库内概率 | Astra 6.3 排名 | Luna 5.6 排名 | 推理 Tokens（各题） | 空行分块 | 状态 |",
+        "| Requested model | Effort | Closest match across three replies | Reference score | Astra rank | Luna rank | Reasoning tokens per reply | Replies with blank lines | Status |",
         "|---|---|---|---|---:|---:|---|---|---|",
     ]
     for r in merged_rows:
@@ -365,16 +365,16 @@ def generate_report(detector, plan: list, bank_lines: list[str]) -> None:
             f"| `{r[0]}` | `{r[1]}` | **`{r[6]}`** | {prob_txt} | {r[11]} | {r[12]} | `{r[14]}` | `{r[16]}` | `{r[18]}` |"
         )
     if not merged_rows:
-        md_lines.append("| *(尚无完整三题组)* | - | - | - | - | - | - | - | - |")
+        md_lines.append("| *(No complete groups yet)* | - | - | - | - | - | - | - | - |")
 
     md_lines.extend(
         [
             "",
-            "## 解读说明",
+            "## Interpretation",
             "",
-            "- 本实验检验当仅改变官方 Responses API 的 `reasoning.effort` 档位时，`gpt-6.3-astra` 与 `gpt-5.6-luna` 的 Dubias 闭集指纹是否仍稳定归属各自型号。",
-            "- 本次 API 测试各档位的合并首选均与请求标签吻合。网页环境可能不同，不能据此排除其他因素。",
-            "- 完整逐题与合并明细见 `exp_a_effort.csv`（已脱敏，不含 API Key 与 `request_id`）。",
+            "Compare the top match with the requested model at each reasoning effort setting. The last column lists each API response status in prompt order.",
+            "An API match does not establish which model handled a web request.",
+            "See [individual and grouped rankings](exp_a_effort.csv). The export excludes API keys and request IDs.",
             "",
         ]
     )
