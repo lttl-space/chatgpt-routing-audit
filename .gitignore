@@ -1,0 +1,15 @@
+private/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.har
+*.log
+/assets/fig*.png
+/SOCIAL_POSTS.md
+/*.csv
+!/targets.csv
+/exp_a_effort.md
+/exp_c_matrix.md
+/exp_c_netcheck.md
+/exp_c_netcheck.json

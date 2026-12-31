@@ -1,0 +1,3 @@
+bank.bin binary
+*.png binary
+*.csv -text

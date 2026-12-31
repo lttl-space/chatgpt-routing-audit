@@ -1,0 +1,17 @@
+﻿arm,setting,round,api_returned,decision,top1,bank_probability,top2,top3,review
+API,gpt-6.3-astra,1,gpt-6.3-astra|gpt-6.3-astra|gpt-6.3-astra,scored,gpt-6.3-astra,0.9827147633740454,gpt-6-astra/6.1-sol,gpt-6.2-astra,False
+API,gpt-5.4,1,gpt-5.4-2026-03-05|gpt-5.4-2026-03-05|gpt-5.4-2026-03-05,scored,gpt-5.4,0.9939103458952764,kimi-k3.1-pro,step-5,False
+API,gpt-6.1-terra,1,gpt-6.1-terra|gpt-6.1-terra|gpt-6.1-terra,scored,gpt-6.1-terra,0.9992130371409007,gpt-6-sol,gpt-6-astra/6.1-sol,False
+API,gpt-6.2-sol,1,gpt-6.2-sol|gpt-6.2-sol|gpt-6.2-sol,scored,gpt-6.2-sol,0.998698840715777,gpt-6.2-astra,gpt-6-astra/6.1-sol,False
+API,gpt-6-luna,1,gpt-6-luna|gpt-6-luna|gpt-6-luna,scored,gpt-6-luna,0.9999725592533086,gpt-5.6-luna,gpt-5.5,False
+API,gpt-5.6-luna,1,gpt-5.6-luna|gpt-5.6-luna|gpt-5.6-luna,scored,gpt-5.6-luna,0.999998345415036,gpt-6-luna,kimi-k3.2-flash,False
+API,gpt-4o,1,gpt-4o-2024-08-06|gpt-4o-2024-08-06|gpt-4o-2024-08-06,scored,gpt-4o,0.9996011174921023,gpt-6.2-sol,deepseek-v4-flash,False
+API,gpt-5.5,1,gpt-5.5-2026-04-23|gpt-5.5-2026-04-23|gpt-5.5-2026-04-23,scored,gpt-5.5,0.9994982712635988,gpt-5.6-sol,gpt-6-sol,False
+API,gpt-6-sol,1,gpt-6-sol|gpt-6-sol|gpt-6-sol,scored,gpt-6-sol,0.999312583239902,gpt-5.5,gpt-6.1-terra,False
+API,gpt-5.6-terra,1,gpt-5.6-terra|gpt-5.6-terra|gpt-5.6-terra,scored,gpt-5.6-terra,0.9999943163850726,gpt-6.1-terra,gpt-6-sol,False
+API,gpt-5.6-sol,1,gpt-5.6-sol|gpt-5.6-sol|gpt-5.6-sol,scored,gpt-5.6-sol,0.992224120637056,gpt-5.5,gpt-6.2-sol,False
+API,gpt-6.2-astra,1,gpt-6.2-astra|gpt-6.2-astra|gpt-6.2-astra,scored,gpt-6.2-astra,0.9968935965470775,gpt-6.3-astra,gpt-6.2-sol,False
+A,Web-GPT6.3-Astra-High,1,||,scored,gpt-5.6-luna,0.9997954236092668,gpt-6-luna,gpt-5.5,False
+B,Web-GPT6.3-Astra-High,1,||,scored,gpt-6.3-astra,0.9473906993940374,gpt-6.2-astra,gpt-6-astra/6.1-sol,False
+B,Web-GPT6.3-Astra-High,2,||,scored,gpt-6.3-astra,0.9826512143634827,gpt-6-astra/6.1-sol,gpt-6.2-astra,True
+A,Web-GPT6.3-Astra-High,2,||,scored,gpt-5.6-luna,0.9951969090877211,gpt-6-luna,gpt-5.5,True

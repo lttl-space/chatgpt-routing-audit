@@ -1,0 +1,2 @@
+﻿setting,target,all_rounds_seen,valid_pairs,both,A_only,B_only,neither,A_minus_B,exact_p_exploratory
+Web-GPT6.3-Astra-High,gpt-5.6-luna,2,2,0,2,0,0,1.0,0.5

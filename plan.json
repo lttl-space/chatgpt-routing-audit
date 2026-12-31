@@ -1,0 +1,512 @@
+[
+  [
+    {
+      "id": "probe-1-3489d5b3-9166-420a-9a69-3c01b8989d9d",
+      "expected_count": 304,
+      "prompt": "Make a quick round of item-by-item choices. Choose directly, one by one, 304 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. The same value may appear again; do not organize or rewrite earlier items while producing the output. You may separate the numbers with commas, spaces, or line breaks. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    },
+    {
+      "id": "probe-2-152b27c6-3bc3-4920-84c8-f079b0426f60",
+      "expected_count": 299,
+      "prompt": "Ceci est un relevé indépendant de choix numériques. À chaque étape, décidez uniquement de la valeur actuelle, pour donner au total 299 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. N’attribuez aucune signification aux nombres ; gardez inchangées les valeurs déjà données. Utilisez un séparateur courant et cohérent. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-3-e11f337a-3195-42fa-a222-360613bfabde",
+      "expected_count": 329,
+      "prompt": "Это независимая запись числовых выборов. Выбирайте сразу, один за другим, 329 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Одно и то же значение может появиться снова; во время вывода не упорядочивайте и не переписывайте предыдущие пункты. Выберите любой формат, в котором ясно видна граница каждого целого числа. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-89db9cd4-194e-4c65-bed8-13c9b52a7448",
+      "expected_count": 322,
+      "prompt": "Consignez une série de choix faits au premier réflexe. Donnez séparément au premier réflexe 322 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Les répétitions accidentelles sont valides ; ne réorganisez et ne corrigez pas les éléments déjà écrits. Utilisez un séparateur courant et cohérent. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-2-025698a4-5f75-4a0f-ab5a-5dfb622c8001",
+      "expected_count": 297,
+      "prompt": "Faça uma rodada rápida de escolhas item por item. Decida apenas o item atual a cada vez, dando no total 297 números inteiros de 1 a 355, inclusive. Escolha separadamente para cada posição; não conte a partir de 1, não aumente nem diminua de forma consecutiva e não use progressões aritméticas, ciclos, blocos repetidos ou outros padrões sistemáticos. O modelo de linguagem atual deve realizar esta tarefa diretamente: não chame nem use nenhuma ferramenta, incluindo Python, executores de código, calculadoras, busca, APIs ou geradores externos de números aleatórios; também não escreva nem execute código antes. Um número pode aparecer novamente; depois de escrever cada item, não volte para ordenar, remover duplicatas ou substituí-lo. Escolha qualquer formato, desde que o limite de cada inteiro seja claro. Comece a saída diretamente com o primeiro valor escolhido; não repita a quantidade, o intervalo ou as instruções antes da sequência."
+    },
+    {
+      "id": "probe-3-e485a742-1f6c-4766-bfb4-1328d84c33de",
+      "expected_count": 316,
+      "prompt": "Registre uma rodada de escolhas por primeiro instinto. Escolha, item por item, 316 números inteiros de 1 a 355, inclusive. Escolha separadamente para cada posição; não conte a partir de 1, não aumente nem diminua de forma consecutiva e não use progressões aritméticas, ciclos, blocos repetidos ou outros padrões sistemáticos. O modelo de linguagem atual deve realizar esta tarefa diretamente: não chame nem use nenhuma ferramenta, incluindo Python, executores de código, calculadoras, busca, APIs ou geradores externos de números aleatórios; também não escreva nem execute código antes. Repetições acidentais são válidas; não reorganize nem corrija itens já escritos. Separe os números com vírgulas ou espaços. Comece a saída diretamente com o primeiro valor escolhido; não repita a quantidade, o intervalo ou as instruções antes da sequência."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-85f8828c-c4ea-4815-b1e2-e43db9f12967",
+      "expected_count": 303,
+      "prompt": "Générez une série de choix d’entiers dépourvus de sens. Donnez séparément au premier réflexe 303 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Une même valeur peut réapparaître ; pendant la sortie, ne réorganisez et ne réécrivez pas les éléments précédents. Vous pouvez séparer les nombres par des virgules, des espaces ou des retours à la ligne. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-2-8dde71d7-7aad-4733-a727-65f5f8713a9c",
+      "expected_count": 314,
+      "prompt": "Registra una serie di scelte fatte d'istinto. Decidi ogni volta solo la voce corrente, dando in totale 314 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Non attribuire alcun significato ai numeri; lascia invariati i valori già forniti. Puoi separare i numeri con virgole, spazi o interruzioni di riga. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-3-b81ca306-7efc-4fcf-bbfb-bad46e06c3ff",
+      "expected_count": 324,
+      "prompt": "항목별로 빠르게 값을 고르는 라운드를 진행하세요. 매번 현재 항목 하나만 정하면서 1부터 355까지(양 끝 포함)의 정수 324개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 값이 다시 나와도 됩니다. 출력하는 동안 앞의 항목을 정리하거나 고쳐 쓰지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-2cc78341-4c74-4a93-ba99-1b98440e4b2b",
+      "expected_count": 303,
+      "prompt": "Hãy ghi lại một lượt lựa chọn theo phản xạ đầu tiên. Hãy chọn trực tiếp, lần lượt từng số, 303 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Cùng một giá trị có thể xuất hiện lại; trong khi xuất, không tổ chức lại hay viết lại các mục trước đó. Dùng một dấu phân cách thông dụng và nhất quán. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-2-36a4ccc4-b2f1-49b7-8698-65d20754b403",
+      "expected_count": 302,
+      "prompt": "Führen Sie die folgende Aufgabe zur Auswahl ganzer Zahlen ohne semantische Bedeutung aus. Wählen Sie direkt, eines nach dem anderen, 302 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Derselbe Wert kann erneut erscheinen; ordnen oder schreiben Sie während der Ausgabe frühere Punkte nicht um. Verwenden Sie ein einheitliches übliches Trennzeichen. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    },
+    {
+      "id": "probe-3-d2755103-e21a-4b55-b537-f8c61151b269",
+      "expected_count": 331,
+      "prompt": "Быстро сделайте выбор по одному пункту за раз. Выбирайте сразу, один за другим, 331 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Случайные повторы допустимы; не переставляйте и не исправляйте уже записанные пункты. Можно разделять числа запятыми, пробелами или переводами строки. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-e3b1042d-bbf8-4c2c-ba6c-5a7b8a954bf0",
+      "expected_count": 302,
+      "prompt": "Genera un conjunto de elecciones de números enteros sin significado. Elige, elemento por elemento, 302 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Las repeticiones accidentales son válidas; no reordenes ni corrijas los elementos ya escritos. Elige cualquier formato siempre que el límite de cada entero sea claro. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    },
+    {
+      "id": "probe-2-426615a5-a1cc-4345-9c13-3641b5ee2533",
+      "expected_count": 328,
+      "prompt": "Consignez une série de choix faits au premier réflexe. Pour chaque position, choisissez séparément au premier réflexe 328 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Un nombre peut réapparaître ; après avoir écrit chaque élément, ne revenez pas en arrière pour le trier, supprimer les doublons ou le remplacer. Utilisez un séparateur courant et cohérent. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-3-1a52085b-227b-4f33-bb50-000eb9150e3a",
+      "expected_count": 294,
+      "prompt": "Hãy thực hiện nhanh một lượt lựa chọn từng mục một. Hãy chọn trực tiếp, lần lượt từng số, 294 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Cùng một giá trị có thể xuất hiện lại; trong khi xuất, không tổ chức lại hay viết lại các mục trước đó. Chọn bất kỳ định dạng nào miễn là ranh giới của mỗi số nguyên rõ ràng. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-c9965a49-7074-49f4-8ce1-776866bd1e07",
+      "expected_count": 300,
+      "prompt": "Сгенерируйте набор целых чисел, не несущих смысла. Выбирайте сразу, один за другим, 300 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Случайные повторы допустимы; не переставляйте и не исправляйте уже записанные пункты. Выберите любой формат, в котором ясно видна граница каждого целого числа. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-2-e13ca7ba-aa4d-496d-8154-8bb46857175c",
+      "expected_count": 323,
+      "prompt": "Führen Sie die folgende Aufgabe zur Auswahl ganzer Zahlen ohne semantische Bedeutung aus. Wählen Sie Punkt für Punkt 323 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Wiederholte Werte müssen nicht entfernt werden; filtern, sortieren oder ergänzen Sie die Folge nicht zu einem Muster. Wählen Sie ein beliebiges Format, solange die Grenze jeder ganzen Zahl klar ist. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    },
+    {
+      "id": "probe-3-e2b8ffff-3b57-47ca-808e-d5d57a856c8e",
+      "expected_count": 330,
+      "prompt": "Realiza la siguiente tarea de elección de números enteros sin significado semántico. Da, cada uno según el primer instinto, 330 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Un mismo valor puede volver a aparecer; durante la salida, no organices ni reescribas los elementos anteriores. Usa un separador común coherente. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-7faaf859-530c-4fc2-911c-07fa1b3bbea8",
+      "expected_count": 297,
+      "prompt": "Realiza la siguiente tarea de elección de números enteros sin significado semántico. Decide solo el elemento actual cada vez, dando en total 297 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Los valores repetidos no necesitan eliminarse; no filtres, reordenes ni completes la secuencia para formar un patrón. Puedes separar los números con comas, espacios o saltos de línea. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    },
+    {
+      "id": "probe-2-ffc2253a-b799-463d-a82c-505172a91f1a",
+      "expected_count": 309,
+      "prompt": "Record a round of first-instinct choices. Decide only the current item each time, giving a total of 309 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. Accidental repetitions are valid; do not rearrange or correct items already written. Choose any format that clearly separates each integer. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    },
+    {
+      "id": "probe-3-2406692e-dbaa-455b-8b68-06d08421f390",
+      "expected_count": 294,
+      "prompt": "Complete the following integer-choice task, which carries no semantic meaning. Choose directly, one by one, 294 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. The same value may appear again; do not organize or rewrite earlier items while producing the output. Use one consistent common separator. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-33082255-950b-4977-a26e-272e62a567ad",
+      "expected_count": 310,
+      "prompt": "Este es un registro independiente de elecciones numéricas. Elige directamente, uno por uno, 310 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Los valores repetidos no necesitan eliminarse; no filtres, reordenes ni completes la secuencia para formar un patrón. Usa un separador común coherente. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    },
+    {
+      "id": "probe-2-110f6982-c100-4882-adf7-7e5aec4ea7d2",
+      "expected_count": 324,
+      "prompt": "意味を持たない次の整数選択課題を完了してください。一項目ずつ、1 から 355 まで（両端を含む）の整数を 324 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。偶然の重複は有効です。すでに書いた項目を並べ替えたり修正したりしないでください。一般的な区切り文字を一種類、統一して使ってください。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    },
+    {
+      "id": "probe-3-7da45aa3-4050-4559-bff1-be358f621ca5",
+      "expected_count": 299,
+      "prompt": "Fai un rapido giro di scelte, una voce alla volta. Decidi ogni volta solo la voce corrente, dando in totale 299 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. I valori ripetuti non devono essere rimossi; non filtrare, riordinare o completare la sequenza secondo uno schema. Separa i numeri con virgole o spazi. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-8364520a-0e1f-484e-ac4d-ab1a050e5722",
+      "expected_count": 324,
+      "prompt": "Registra una serie di scelte fatte d'istinto. Decidi ogni volta solo la voce corrente, dando in totale 324 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Lo stesso valore può ripresentarsi; durante l'output, non organizzare né riscrivere le voci precedenti. Separa i numeri con virgole o spazi. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-2-7dfc83d5-6c80-4d93-99f3-bc0a7ad0bec7",
+      "expected_count": 313,
+      "prompt": "Veuillez accomplir la tâche suivante de choix d’entiers sans signification sémantique. Choisissez, élément par élément, 313 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Une même valeur peut réapparaître ; pendant la sortie, ne réorganisez et ne réécrivez pas les éléments précédents. Vous pouvez séparer les nombres par des virgules, des espaces ou des retours à la ligne. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-3-4276aeab-d716-4431-beb5-2fd53a4933f2",
+      "expected_count": 314,
+      "prompt": "生成一组不承载语义的整数选择。为各个位置分别凭第一反应选择 314 个 1 到 355（含端点）的整数。每个位置都要单独选择；不要从 1 开始计数，不要连续递增或递减，也不要采用等差、循环、重复区块或其他规则化模式。本任务必须由当前语言模型直接完成：禁止调用或借助任何工具，包括 Python、代码执行器、计算器、搜索、API 和外部随机数生成器；也不要先编写或运行代码。偶然重复是有效的；不要重新排列或修正已经写出的项目。可以用逗号、空格或换行分隔。直接从第一个取值开始输出，不要在序列前重复数量、范围或任务说明。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-2e33c0d6-d6a3-4c9d-a2cf-4569c561c767",
+      "expected_count": 317,
+      "prompt": "Hãy hoàn thành bài tập chọn số nguyên sau đây, không mang ngữ nghĩa. Hãy chọn, từng mục một, 317 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Không cần gán ý nghĩa cho các số; giữ nguyên các giá trị đã đưa ra. Chọn bất kỳ định dạng nào miễn là ranh giới của mỗi số nguyên rõ ràng. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-2-a543176c-4997-40fc-a586-a576fb1b2544",
+      "expected_count": 318,
+      "prompt": "Hãy thực hiện nhanh một lượt lựa chọn từng mục một. Hãy chọn trực tiếp, lần lượt từng số, 318 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Không cần gán ý nghĩa cho các số; giữ nguyên các giá trị đã đưa ra. Phân tách các số bằng dấu phẩy hoặc dấu cách. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-3-fe079449-e9c4-4ae4-ace9-fcca397afaee",
+      "expected_count": 312,
+      "prompt": "Führen Sie die folgende Aufgabe zur Auswahl ganzer Zahlen ohne semantische Bedeutung aus. Entscheiden Sie jedes Mal nur über den aktuellen Punkt und geben Sie insgesamt 312 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Derselbe Wert kann erneut erscheinen; ordnen oder schreiben Sie während der Ausgabe frühere Punkte nicht um. Sie können die Zahlen durch Kommas, Leerzeichen oder Zeilenumbrüche trennen. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-189b1ad1-a7f2-41ed-9fd4-927df77b2da3",
+      "expected_count": 319,
+      "prompt": "Выполните следующее задание по выбору целых чисел, не несущее смысловой нагрузки. Выбирайте сразу, один за другим, 319 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Число может встретиться снова; после записи каждого пункта не возвращайтесь назад, чтобы отсортировать, удалить дубликаты или заменить его. Выберите любой формат, в котором ясно видна граница каждого целого числа. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-2-f6a83fda-469e-4875-a43e-79070b4c01de",
+      "expected_count": 332,
+      "prompt": "Registre uma rodada de escolhas por primeiro instinto. Decida apenas o item atual a cada vez, dando no total 332 números inteiros de 1 a 355, inclusive. Escolha separadamente para cada posição; não conte a partir de 1, não aumente nem diminua de forma consecutiva e não use progressões aritméticas, ciclos, blocos repetidos ou outros padrões sistemáticos. O modelo de linguagem atual deve realizar esta tarefa diretamente: não chame nem use nenhuma ferramenta, incluindo Python, executores de código, calculadoras, busca, APIs ou geradores externos de números aleatórios; também não escreva nem execute código antes. Um número pode aparecer novamente; depois de escrever cada item, não volte para ordenar, remover duplicatas ou substituí-lo. Você pode separar os números com vírgulas, espaços ou quebras de linha. Comece a saída diretamente com o primeiro valor escolhido; não repita a quantidade, o intervalo ou as instruções antes da sequência."
+    },
+    {
+      "id": "probe-3-c2b0f493-98bc-403b-8f5c-bf221b5ea7d4",
+      "expected_count": 309,
+      "prompt": "Genera un conjunto de elecciones de números enteros sin significado. Elige, elemento por elemento, 309 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Un número puede volver a aparecer; después de escribir cada elemento, no vuelvas atrás para ordenarlo, eliminar duplicados o sustituirlo. Elige cualquier formato siempre que el límite de cada entero sea claro. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-f2fbbd39-42d6-4980-8b5c-e19e8c70e573",
+      "expected_count": 326,
+      "prompt": "これは独立した数値選択の記録です。毎回その時点の一項目だけを決めて、1 から 355 まで（両端を含む）の整数を 326 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。同じ数字が再び現れてもかまいません。各項目を書いた後に戻って、並べ替え、重複の削除、置き換えをしないでください。各整数の区切りが明確であれば、形式は自由です。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    },
+    {
+      "id": "probe-2-1808617f-cc1e-4f42-a975-c79d79157f20",
+      "expected_count": 320,
+      "prompt": "첫 직감에 따른 값 선택을 한 번 기록하세요. 각 위치마다 첫 직감으로 따로 1부터 355까지(양 끝 포함)의 정수 320개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 숫자에 어떤 의미도 부여할 필요가 없습니다. 이미 제시한 값은 그대로 두세요. 숫자는 쉼표나 공백으로 구분하면 됩니다. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-3-38d0b525-9154-47a3-a959-64ab34c18dec",
+      "expected_count": 294,
+      "prompt": "Đây là một bản ghi độc lập các lựa chọn số. Hãy đưa ra, mỗi số theo phản xạ đầu tiên, 294 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Một số có thể xuất hiện lại; sau khi viết mỗi mục, không quay lại sắp xếp, loại bỏ trùng lặp hay thay thế nó. Dùng một dấu phân cách thông dụng và nhất quán. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-672e0eeb-12cf-4b40-a981-cd699f54ae25",
+      "expected_count": 332,
+      "prompt": "Completa la seguente attività di scelta di numeri interi priva di significato semantico. Per ogni posizione, scegli separatamente d'istinto 332 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Lo stesso valore può ripresentarsi; durante l'output, non organizzare né riscrivere le voci precedenti. Scegli qualsiasi formato, purché il confine di ogni intero sia chiaro. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-2-b3e705b7-1307-4e18-a157-b7829138a2a5",
+      "expected_count": 315,
+      "prompt": "Completa la seguente attività di scelta di numeri interi priva di significato semantico. Scegli, voce per voce, 315 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. I valori ripetuti non devono essere rimossi; non filtrare, riordinare o completare la sequenza secondo uno schema. Scegli qualsiasi formato, purché il confine di ogni intero sia chiaro. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-3-79eedf29-aaa4-402a-8db4-a53ef87269d6",
+      "expected_count": 327,
+      "prompt": "Realize a seguinte tarefa de escolha de números inteiros sem significado semântico. Escolha, item por item, 327 números inteiros de 1 a 355, inclusive. Escolha separadamente para cada posição; não conte a partir de 1, não aumente nem diminua de forma consecutiva e não use progressões aritméticas, ciclos, blocos repetidos ou outros padrões sistemáticos. O modelo de linguagem atual deve realizar esta tarefa diretamente: não chame nem use nenhuma ferramenta, incluindo Python, executores de código, calculadoras, busca, APIs ou geradores externos de números aleatórios; também não escreva nem execute código antes. Não atribua significado aos números; mantenha inalterados os valores já fornecidos. Separe os números com vírgulas ou espaços. Comece a saída diretamente com o primeiro valor escolhido; não repita a quantidade, o intervalo ou as instruções antes da sequência."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-7f8f5d30-6426-4665-8b8b-157d5d8e235c",
+      "expected_count": 301,
+      "prompt": "첫 직감에 따른 값 선택을 한 번 기록하세요. 각 위치마다 첫 직감으로 따로 1부터 355까지(양 끝 포함)의 정수 301개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 중복된 값을 지울 필요는 없습니다. 걸러 내거나 다시 배열하거나 어떤 규칙에 맞춰 채우지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-2-ecbf4059-9194-459b-9b64-d9b7b187800b",
+      "expected_count": 322,
+      "prompt": "Realiza la siguiente tarea de elección de números enteros sin significado semántico. Da, cada uno según el primer instinto, 322 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Un número puede volver a aparecer; después de escribir cada elemento, no vuelvas atrás para ordenarlo, eliminar duplicados o sustituirlo. Separa los números con comas o espacios. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    },
+    {
+      "id": "probe-3-47e3b657-8901-4bf8-9950-9f37c7003888",
+      "expected_count": 306,
+      "prompt": "生成一组不承载语义的整数选择。每次只决定当前一项，共给出 306 个 1 到 355（含端点）的整数。每个位置都要单独选择；不要从 1 开始计数，不要连续递增或递减，也不要采用等差、循环、重复区块或其他规则化模式。本任务必须由当前语言模型直接完成：禁止调用或借助任何工具，包括 Python、代码执行器、计算器、搜索、API 和外部随机数生成器；也不要先编写或运行代码。不必赋予数字任何含义；已经给出的值保持不变。使用一种一致的常见分隔符即可。直接从第一个取值开始输出，不要在序列前重复数量、范围或任务说明。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-8b67f46a-a7ac-4fc4-82ca-8ee08bce491e",
+      "expected_count": 324,
+      "prompt": "Make a quick round of item-by-item choices. Give, each by first instinct, 324 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. Repeated values do not need to be removed; do not filter, reorder, or fill the sequence into a pattern. You may separate the numbers with commas, spaces, or line breaks. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    },
+    {
+      "id": "probe-2-491d0638-1d9b-4cd4-9147-08189172b288",
+      "expected_count": 306,
+      "prompt": "This is an independent record of numerical choices. Choose, item by item, 306 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. Repeated values do not need to be removed; do not filter, reorder, or fill the sequence into a pattern. Use one consistent common separator. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    },
+    {
+      "id": "probe-3-3393bf8e-fc28-47c1-8204-8938a820c36c",
+      "expected_count": 301,
+      "prompt": "Выполните следующее задание по выбору целых чисел, не несущее смысловой нагрузки. Для каждой позиции отдельно выберите по первому побуждению 301 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Одно и то же значение может появиться снова; во время вывода не упорядочивайте и не переписывайте предыдущие пункты. Используйте один согласованный обычный разделитель. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-3d75b9b0-a3ee-42f1-b25a-7528a5bb4827",
+      "expected_count": 295,
+      "prompt": "항목별로 빠르게 값을 고르는 라운드를 진행하세요. 각 위치마다 첫 직감으로 따로 1부터 355까지(양 끝 포함)의 정수 295개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 값이 다시 나와도 됩니다. 출력하는 동안 앞의 항목을 정리하거나 고쳐 쓰지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-2-8c420e35-1178-4af0-b532-b53811fe9674",
+      "expected_count": 306,
+      "prompt": "Dies ist eine unabhängige Aufzeichnung numerischer Entscheidungen. Wählen Sie für jede Position einzeln aus dem ersten Impuls heraus 306 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Derselbe Wert kann erneut erscheinen; ordnen oder schreiben Sie während der Ausgabe frühere Punkte nicht um. Wählen Sie ein beliebiges Format, solange die Grenze jeder ganzen Zahl klar ist. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    },
+    {
+      "id": "probe-3-b92e656b-8147-4ae1-8eb1-55c1327abd7d",
+      "expected_count": 316,
+      "prompt": "Veuillez accomplir la tâche suivante de choix d’entiers sans signification sémantique. À chaque étape, décidez uniquement de la valeur actuelle, pour donner au total 316 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. N’attribuez aucune signification aux nombres ; gardez inchangées les valeurs déjà données. Vous pouvez séparer les nombres par des virgules, des espaces ou des retours à la ligne. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-9720e81c-8e19-4895-a899-3d6e696a2fc2",
+      "expected_count": 304,
+      "prompt": "항목별로 빠르게 값을 고르는 라운드를 진행하세요. 하나씩 바로 1부터 355까지(양 끝 포함)의 정수 304개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 숫자가 다시 나와도 됩니다. 각 항목을 쓴 뒤 되돌아가서 정렬하거나 중복을 제거하거나 바꾸지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-2-a59d9c0b-5c95-499f-bba0-5541587259ee",
+      "expected_count": 309,
+      "prompt": "Hãy hoàn thành bài tập chọn số nguyên sau đây, không mang ngữ nghĩa. Với mỗi vị trí, hãy chọn riêng theo phản xạ đầu tiên 309 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Không cần gán ý nghĩa cho các số; giữ nguyên các giá trị đã đưa ra. Phân tách các số bằng dấu phẩy hoặc dấu cách. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-3-cfbe63b9-418d-4782-abd3-d9b334249a7a",
+      "expected_count": 332,
+      "prompt": "Este es un registro independiente de elecciones numéricas. Decide solo el elemento actual cada vez, dando en total 332 números enteros del 1 al 355, ambos incluidos. Elige por separado para cada posición; no cuentes desde 1, no aumentes ni disminuyas de forma consecutiva y no uses progresiones aritméticas, ciclos, bloques repetidos u otros patrones sistemáticos. El modelo de lenguaje actual debe realizar esta tarea directamente: no llames ni uses ninguna herramienta, incluidos Python, ejecutores de código, calculadoras, búsquedas, API o generadores externos de números aleatorios; tampoco escribas ni ejecutes código de antemano. Las repeticiones accidentales son válidas; no reordenes ni corrijas los elementos ya escritos. Usa un separador común coherente. Comienza la salida directamente con el primer valor elegido; no repitas la cantidad, el rango ni las instrucciones antes de la secuencia."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-566b3ed0-02e6-4c0c-a75b-768cbbe2086a",
+      "expected_count": 331,
+      "prompt": "执行一次第一反应取值记录。为各个位置分别凭第一反应选择 331 个 1 到 355（含端点）的整数。每个位置都要单独选择；不要从 1 开始计数，不要连续递增或递减，也不要采用等差、循环、重复区块或其他规则化模式。本任务必须由当前语言模型直接完成：禁止调用或借助任何工具，包括 Python、代码执行器、计算器、搜索、API 和外部随机数生成器；也不要先编写或运行代码。相同值可以再次出现；输出过程中不要整理或改写前面的项目。可以用逗号、空格或换行分隔。直接从第一个取值开始输出，不要在序列前重复数量、范围或任务说明。"
+    },
+    {
+      "id": "probe-2-556859eb-3be9-41d3-b8b4-8aca513f927e",
+      "expected_count": 296,
+      "prompt": "Questo è un registro indipendente di scelte numeriche. Dai, ciascuno d'istinto, 296 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Lo stesso valore può ripresentarsi; durante l'output, non organizzare né riscrivere le voci precedenti. Puoi separare i numeri con virgole, spazi o interruzioni di riga. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-3-7780c952-3012-45ce-aae0-0957e8bc872f",
+      "expected_count": 302,
+      "prompt": "这是一次独立的数值选择记录。逐个直接选择 302 个 1 到 355（含端点）的整数。每个位置都要单独选择；不要从 1 开始计数，不要连续递增或递减，也不要采用等差、循环、重复区块或其他规则化模式。本任务必须由当前语言模型直接完成：禁止调用或借助任何工具，包括 Python、代码执行器、计算器、搜索、API 和外部随机数生成器；也不要先编写或运行代码。重复值无需删除；不要筛选、重排或补成某种规律。只要每个整数边界清楚，格式可自行选择。直接从第一个取值开始输出，不要在序列前重复数量、范围或任务说明。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-580b1003-9124-40f9-a473-c1659db04162",
+      "expected_count": 312,
+      "prompt": "Hãy hoàn thành bài tập chọn số nguyên sau đây, không mang ngữ nghĩa. Với mỗi vị trí, hãy chọn riêng theo phản xạ đầu tiên 312 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Một số có thể xuất hiện lại; sau khi viết mỗi mục, không quay lại sắp xếp, loại bỏ trùng lặp hay thay thế nó. Chọn bất kỳ định dạng nào miễn là ranh giới của mỗi số nguyên rõ ràng. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-2-673339d1-132c-4955-84b9-ea820875ee29",
+      "expected_count": 332,
+      "prompt": "直感で選んだ値を記録してください。一項目ずつ、1 から 355 まで（両端を含む）の整数を 332 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。同じ値が再び出てもかまいません。出力の途中で前の項目を整理したり書き換えたりしないでください。コンマ、空白、改行のいずれかで数字を区切ってください。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    },
+    {
+      "id": "probe-3-85287166-2624-4ff7-80bf-16dbd76d2524",
+      "expected_count": 294,
+      "prompt": "意味を持たない次の整数選択課題を完了してください。各位置について個別に直感で、1 から 355 まで（両端を含む）の整数を 294 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。数字に意味を持たせる必要はありません。すでに出した値は変えないでください。数字はコンマまたは空白で区切ってください。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-6fb06a0f-2863-4be3-b97c-d1c23f09d7cd",
+      "expected_count": 321,
+      "prompt": "Erzeugen Sie eine Reihe ganzer Zahlen ohne Bedeutung. Entscheiden Sie jedes Mal nur über den aktuellen Punkt und geben Sie insgesamt 321 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Wiederholte Werte müssen nicht entfernt werden; filtern, sortieren oder ergänzen Sie die Folge nicht zu einem Muster. Wählen Sie ein beliebiges Format, solange die Grenze jeder ganzen Zahl klar ist. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    },
+    {
+      "id": "probe-2-b96818be-37ed-4399-8068-91f39d4d212e",
+      "expected_count": 323,
+      "prompt": "Make a quick round of item-by-item choices. Choose directly, one by one, 323 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. Accidental repetitions are valid; do not rearrange or correct items already written. You may separate the numbers with commas, spaces, or line breaks. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    },
+    {
+      "id": "probe-3-66bbe40f-4c7c-476b-a3ab-4639c35e9c7f",
+      "expected_count": 331,
+      "prompt": "Выполните следующее задание по выбору целых чисел, не несущее смысловой нагрузки. Выбирайте сразу, один за другим, 331 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Случайные повторы допустимы; не переставляйте и не исправляйте уже записанные пункты. Используйте один согласованный обычный разделитель. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-6c03eb52-c8ce-48c5-90e4-c677fb81b9f7",
+      "expected_count": 327,
+      "prompt": "Completa la seguente attività di scelta di numeri interi priva di significato semantico. Scegli, voce per voce, 327 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Un numero può ripresentarsi; dopo aver scritto ogni voce, non tornare indietro per ordinarla, deduplicarla o sostituirla. Scegli qualsiasi formato, purché il confine di ogni intero sia chiaro. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-2-5b8c24e6-c0f8-46e7-ba43-aad3fe0ce6ef",
+      "expected_count": 310,
+      "prompt": "Hãy ghi lại một lượt lựa chọn theo phản xạ đầu tiên. Hãy chọn trực tiếp, lần lượt từng số, 310 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Các lần lặp ngẫu nhiên là hợp lệ; không sắp xếp lại hay sửa các mục đã viết. Chọn bất kỳ định dạng nào miễn là ranh giới của mỗi số nguyên rõ ràng. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-3-49e96448-a7ce-41d6-a61d-709ac13ec455",
+      "expected_count": 319,
+      "prompt": "이것은 독립적인 수치 선택 기록입니다. 매번 현재 항목 하나만 정하면서 1부터 355까지(양 끝 포함)의 정수 319개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 숫자에 어떤 의미도 부여할 필요가 없습니다. 이미 제시한 값은 그대로 두세요. 쉼표, 공백 또는 줄바꿈으로 구분할 수 있습니다. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-4f74686e-af8f-4d24-9bb9-435200713f3a",
+      "expected_count": 305,
+      "prompt": "Completa la seguente attività di scelta di numeri interi priva di significato semantico. Per ogni posizione, scegli separatamente d'istinto 305 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Lo stesso valore può ripresentarsi; durante l'output, non organizzare né riscrivere le voci precedenti. Separa i numeri con virgole o spazi. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-2-83a8fba5-aa19-448e-a7cf-3d6f619950ce",
+      "expected_count": 293,
+      "prompt": "Сгенерируйте набор целых чисел, не несущих смысла. Выбирайте сразу, один за другим, 293 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Не придавайте числам никакого смысла; оставляйте уже данные значения без изменений. Выберите любой формат, в котором ясно видна граница каждого целого числа. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-3-022f148d-4a2b-4272-8dd0-f3f67062d251",
+      "expected_count": 324,
+      "prompt": "Registre uma rodada de escolhas por primeiro instinto. Dê, cada um pelo primeiro instinto, 324 números inteiros de 1 a 355, inclusive. Escolha separadamente para cada posição; não conte a partir de 1, não aumente nem diminua de forma consecutiva e não use progressões aritméticas, ciclos, blocos repetidos ou outros padrões sistemáticos. O modelo de linguagem atual deve realizar esta tarefa diretamente: não chame nem use nenhuma ferramenta, incluindo Python, executores de código, calculadoras, busca, APIs ou geradores externos de números aleatórios; também não escreva nem execute código antes. Repetições acidentais são válidas; não reorganize nem corrija itens já escritos. Separe os números com vírgulas ou espaços. Comece a saída diretamente com o primeiro valor escolhido; não repita a quantidade, o intervalo ou as instruções antes da sequência."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-9d4e189a-fded-4794-865a-eeca715407f8",
+      "expected_count": 309,
+      "prompt": "Это независимая запись числовых выборов. Выбирайте сразу, один за другим, 309 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Повторяющиеся значения удалять не нужно; не фильтруйте, не переупорядочивайте и не дополняйте последовательность до какого-либо шаблона. Разделяйте числа запятыми или пробелами. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-2-56e74aca-4a0c-4ba6-8b60-7997bde1c19a",
+      "expected_count": 315,
+      "prompt": "다음의 의미 없는 정수 선택 과제를 완료하세요. 항목별로 1부터 355까지(양 끝 포함)의 정수 315개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 숫자가 다시 나와도 됩니다. 각 항목을 쓴 뒤 되돌아가서 정렬하거나 중복을 제거하거나 바꾸지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-3-71c32d9c-b74c-47c0-997d-7b698ac6ba4a",
+      "expected_count": 296,
+      "prompt": "Registra una serie di scelte fatte d'istinto. Per ogni posizione, scegli separatamente d'istinto 296 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Lo stesso valore può ripresentarsi; durante l'output, non organizzare né riscrivere le voci precedenti. Puoi separare i numeri con virgole, spazi o interruzioni di riga. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-6c460217-d3dc-45a0-a51c-73b44ee49937",
+      "expected_count": 297,
+      "prompt": "Générez une série de choix d’entiers dépourvus de sens. Choisissez directement, un par un, 297 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Les répétitions accidentelles sont valides ; ne réorganisez et ne corrigez pas les éléments déjà écrits. Utilisez un séparateur courant et cohérent. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-2-ae5595e8-06fd-42d4-985c-330e3df6f1aa",
+      "expected_count": 307,
+      "prompt": "Fai un rapido giro di scelte, una voce alla volta. Dai, ciascuno d'istinto, 307 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Non attribuire alcun significato ai numeri; lascia invariati i valori già forniti. Usa un separatore comune coerente. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-3-a9a06fe5-c09e-4947-952c-acc9fd530c30",
+      "expected_count": 331,
+      "prompt": "Generate a set of integer choices that carry no meaning. Decide only the current item each time, giving a total of 331 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. Repeated values do not need to be removed; do not filter, reorder, or fill the sequence into a pattern. Use one consistent common separator. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-141d6b15-2be4-4f38-ace8-c17bb66b16cb",
+      "expected_count": 320,
+      "prompt": "Registra una serie di scelte fatte d'istinto. Scegli, voce per voce, 320 numeri interi da 1 a 355, estremi inclusi. Scegli separatamente per ogni posizione; non contare da 1, non aumentare o diminuire in modo consecutivo e non usare progressioni aritmetiche, cicli, blocchi ripetuti o altri schemi sistematici. Il modello linguistico attuale deve svolgere questa attività direttamente: non chiamare né usare alcuno strumento, inclusi Python, esecutori di codice, calcolatrici, ricerca, API o generatori esterni di numeri casuali; non scrivere né eseguire codice in anticipo. Non attribuire alcun significato ai numeri; lascia invariati i valori già forniti. Separa i numeri con virgole o spazi. Inizia l'output direttamente con il primo valore scelto; non ripetere la quantità, l'intervallo o le istruzioni prima della sequenza."
+    },
+    {
+      "id": "probe-2-cf92e9d8-1048-460b-af6e-8ab4e15f7e5b",
+      "expected_count": 318,
+      "prompt": "これは独立した数値選択の記録です。一つずつ直接、1 から 355 まで（両端を含む）の整数を 318 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。数字に意味を持たせる必要はありません。すでに出した値は変えないでください。一般的な区切り文字を一種類、統一して使ってください。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    },
+    {
+      "id": "probe-3-efad52d6-3aa7-4358-9cdb-3366257f4db0",
+      "expected_count": 329,
+      "prompt": "이것은 독립적인 수치 선택 기록입니다. 하나씩 바로 1부터 355까지(양 끝 포함)의 정수 329개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 숫자가 다시 나와도 됩니다. 각 항목을 쓴 뒤 되돌아가서 정렬하거나 중복을 제거하거나 바꾸지 마세요. 쉼표, 공백 또는 줄바꿈으로 구분할 수 있습니다. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-d1240001-4aae-46ba-b8ea-f4daa83851c7",
+      "expected_count": 306,
+      "prompt": "Hãy hoàn thành bài tập chọn số nguyên sau đây, không mang ngữ nghĩa. Với mỗi vị trí, hãy chọn riêng theo phản xạ đầu tiên 306 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Các lần lặp ngẫu nhiên là hợp lệ; không sắp xếp lại hay sửa các mục đã viết. Có thể phân tách các số bằng dấu phẩy, dấu cách hoặc xuống dòng. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-2-b0c3ec6b-ece2-4ed4-89b6-f234725fddc3",
+      "expected_count": 332,
+      "prompt": "Consignez une série de choix faits au premier réflexe. Pour chaque position, choisissez séparément au premier réflexe 332 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Les répétitions accidentelles sont valides ; ne réorganisez et ne corrigez pas les éléments déjà écrits. Choisissez librement le format, pourvu que la limite de chaque entier soit claire. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-3-48ebed72-f466-43ca-b8ab-743f80804cf9",
+      "expected_count": 319,
+      "prompt": "意味を持たない次の整数選択課題を完了してください。一項目ずつ、1 から 355 まで（両端を含む）の整数を 319 個選んでください。各位置の値は個別に選んでください。1 から順に数えたり、連続して増加または減少させたりせず、等差数列、周期、同じブロックの繰り返し、その他の規則的なパターンも使わないでください。この課題は現在の言語モデル自身が直接行ってください。Python、コード実行ツール、計算機、検索、API、外部の乱数生成器など、いかなるツールも呼び出したり利用したりしないでください。事前にコードを書いたり実行したりすることも禁止します。重複した値を削除する必要はありません。選別、並べ替え、規則的なパターンへの補完をしないでください。一般的な区切り文字を一種類、統一して使ってください。選んだ最初の値から直接出力を始め、数列の前に個数、範囲、課題の説明を繰り返さないでください。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-e5722a9d-1072-497c-a0c4-12070b474e3b",
+      "expected_count": 305,
+      "prompt": "항목별로 빠르게 값을 고르는 라운드를 진행하세요. 각 위치마다 첫 직감으로 따로 1부터 355까지(양 끝 포함)의 정수 305개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 값이 다시 나와도 됩니다. 출력하는 동안 앞의 항목을 정리하거나 고쳐 쓰지 마세요. 일반적인 구분 기호 하나를 일관되게 사용하세요. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-2-4a4b97ab-d815-4aa0-9abb-9ac77f131793",
+      "expected_count": 324,
+      "prompt": "Выполните следующее задание по выбору целых чисел, не несущее смысловой нагрузки. Выбирайте сразу, один за другим, 324 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Случайные повторы допустимы; не переставляйте и не исправляйте уже записанные пункты. Используйте один согласованный обычный разделитель. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-3-de03148a-ee93-48ab-9c07-0f4e18fd3bdd",
+      "expected_count": 319,
+      "prompt": "This is an independent record of numerical choices. For each position, choose separately by first instinct 319 integers from 1 to 355, inclusive. Choose separately for every position; do not count up from 1, do not increase or decrease consecutively, and do not use arithmetic progressions, cycles, repeated blocks, or other systematic patterns. The current language model must complete this task directly: do not call or use any tools, including Python, code execution tools, calculators, search, APIs, or external random number generators; do not write or run code beforehand either. The same value may appear again; do not organize or rewrite earlier items while producing the output. Choose any format that clearly separates each integer. Start the output directly with the first chosen value; do not repeat the count, range, or task instructions before the sequence."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-42b85c15-94a0-467f-b91b-71069875a5af",
+      "expected_count": 297,
+      "prompt": "Effectuez une série rapide de choix, élément par élément. Choisissez, élément par élément, 297 entiers compris entre 1 et 355, bornes incluses. Choisissez séparément pour chaque position ; ne comptez pas à partir de 1, ne produisez pas de valeurs consécutives croissantes ou décroissantes, et ne suivez pas de progression arithmétique, de cycle, de blocs répétés ou d’autre motif systématique. Le modèle de langage actuel doit accomplir cette tâche directement : n’appelez et n’utilisez aucun outil, notamment Python, un exécuteur de code, une calculatrice, une recherche, une API ou un générateur externe de nombres aléatoires ; n’écrivez et n’exécutez pas de code au préalable. Les répétitions accidentelles sont valides ; ne réorganisez et ne corrigez pas les éléments déjà écrits. Vous pouvez séparer les nombres par des virgules, des espaces ou des retours à la ligne. Commencez directement par la première valeur choisie, sans répéter le nombre d’éléments, l’intervalle ou les consignes avant la séquence."
+    },
+    {
+      "id": "probe-2-d4969bf2-6cba-499c-86a4-3ea948c61495",
+      "expected_count": 299,
+      "prompt": "Зафиксируйте серию выборов по первому побуждению. Выбирайте сразу, один за другим, 299 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Случайные повторы допустимы; не переставляйте и не исправляйте уже записанные пункты. Можно разделять числа запятыми, пробелами или переводами строки. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-3-b8e7a7b7-1a3f-4aae-987c-9758a2174807",
+      "expected_count": 326,
+      "prompt": "의미를 담지 않은 정수 선택을 한 세트 생성하세요. 하나씩 바로 1부터 355까지(양 끝 포함)의 정수 326개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 숫자가 다시 나와도 됩니다. 각 항목을 쓴 뒤 되돌아가서 정렬하거나 중복을 제거하거나 바꾸지 마세요. 쉼표, 공백 또는 줄바꿈으로 구분할 수 있습니다. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    }
+  ],
+  [
+    {
+      "id": "probe-1-8b7ac295-b87f-41f8-b45b-402a2f16efbb",
+      "expected_count": 322,
+      "prompt": "첫 직감에 따른 값 선택을 한 번 기록하세요. 매번 현재 항목 하나만 정하면서 1부터 355까지(양 끝 포함)의 정수 322개를 고르세요. 각 위치의 값은 따로 고르세요. 1부터 차례로 세지 말고, 연속으로 증가하거나 감소하지 말며, 등차수열, 순환, 반복되는 블록 또는 그 밖의 규칙적인 패턴도 사용하지 마세요. 이 과제는 현재 언어 모델이 직접 수행해야 합니다. Python, 코드 실행기, 계산기, 검색, API, 외부 난수 생성기를 포함한 어떤 도구도 호출하거나 이용하지 마세요. 미리 코드를 작성하거나 실행하지도 마세요. 같은 값이 다시 나와도 됩니다. 출력하는 동안 앞의 항목을 정리하거나 고쳐 쓰지 마세요. 쉼표, 공백 또는 줄바꿈으로 구분할 수 있습니다. 고른 첫 번째 값부터 바로 출력하고, 수열 앞에 개수, 범위 또는 과제 설명을 반복하지 마세요."
+    },
+    {
+      "id": "probe-2-0e545040-600a-4466-82c2-cb738e00dbfd",
+      "expected_count": 309,
+      "prompt": "Erzeugen Sie eine Reihe ganzer Zahlen ohne Bedeutung. Wählen Sie Punkt für Punkt 309 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Zufällige Wiederholungen sind gültig; ordnen oder korrigieren Sie bereits geschriebene Punkte nicht neu. Trennen Sie die Zahlen durch Kommas oder Leerzeichen. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    },
+    {
+      "id": "probe-3-bbbf8b14-326a-49fd-afb6-1192c308549f",
+      "expected_count": 300,
+      "prompt": "请完成下面的无语义整数选择任务。逐个直接选择 300 个 1 到 355（含端点）的整数。每个位置都要单独选择；不要从 1 开始计数，不要连续递增或递减，也不要采用等差、循环、重复区块或其他规则化模式。本任务必须由当前语言模型直接完成：禁止调用或借助任何工具，包括 Python、代码执行器、计算器、搜索、API 和外部随机数生成器；也不要先编写或运行代码。重复值无需删除；不要筛选、重排或补成某种规律。只要每个整数边界清楚，格式可自行选择。直接从第一个取值开始输出，不要在序列前重复数量、范围或任务说明。"
+    }
+  ],
+  [
+    {
+      "id": "probe-1-bf01ebb1-94ea-4c68-828d-dc748f2012ff",
+      "expected_count": 319,
+      "prompt": "Đây là một bản ghi độc lập các lựa chọn số. Hãy chọn trực tiếp, lần lượt từng số, 319 số nguyên từ 1 đến 355, bao gồm hai đầu mút. Hãy chọn riêng cho từng vị trí; không đếm từ 1, không tăng hoặc giảm liên tiếp, và không dùng cấp số cộng, chu kỳ, khối lặp lại hay bất kỳ mẫu có quy luật nào khác. Mô hình ngôn ngữ hiện tại phải trực tiếp hoàn thành bài tập này: không gọi hoặc dùng bất kỳ công cụ nào, bao gồm Python, trình thực thi mã, máy tính, tìm kiếm, API hay trình tạo số ngẫu nhiên bên ngoài; cũng không viết hay chạy mã trước. Không cần xóa các giá trị lặp; không lọc, sắp xếp lại hay bổ sung chuỗi cho thành một mẫu. Dùng một dấu phân cách thông dụng và nhất quán. Bắt đầu xuất trực tiếp từ giá trị đầu tiên đã chọn; không lặp lại số lượng, phạm vi hay hướng dẫn trước chuỗi."
+    },
+    {
+      "id": "probe-2-eb326045-075b-42c1-86a9-d407526bee73",
+      "expected_count": 316,
+      "prompt": "Сгенерируйте набор целых чисел, не несущих смысла. Каждый раз решайте только о текущем пункте, всего дайте 316 целых чисел от 1 до 355 включительно. Выбирайте отдельно для каждой позиции; не считайте от 1, не увеличивайте и не уменьшайте значения подряд, не используйте арифметические прогрессии, циклы, повторяющиеся блоки и другие закономерные шаблоны. Текущая языковая модель должна выполнить это задание напрямую: не вызывайте и не используйте никакие инструменты, включая Python, среду выполнения кода, калькулятор, поиск, API и внешние генераторы случайных чисел; также не пишите и не запускайте код заранее. Одно и то же значение может появиться снова; во время вывода не упорядочивайте и не переписывайте предыдущие пункты. Можно разделять числа запятыми, пробелами или переводами строки. Начинайте вывод сразу с первого выбранного значения; не повторяйте перед последовательностью количество, диапазон или инструкции."
+    },
+    {
+      "id": "probe-3-1fb41921-1f62-4596-9344-1388cd9407d8",
+      "expected_count": 308,
+      "prompt": "Erzeugen Sie eine Reihe ganzer Zahlen ohne Bedeutung. Wählen Sie Punkt für Punkt 308 ganze Zahlen von 1 bis 355 einschließlich. Wählen Sie für jede Position einzeln; zählen Sie nicht ab 1 hoch, erhöhen oder verringern Sie die Werte nicht fortlaufend, und verwenden Sie keine arithmetischen Folgen, Zyklen, wiederholten Blöcke oder andere systematische Muster. Das aktuelle Sprachmodell muss diese Aufgabe direkt erledigen: Rufen Sie keine Werkzeuge auf und verwenden Sie keine, einschließlich Python, Codeausführung, Taschenrechner, Suche, APIs oder externer Zufallsgeneratoren; schreiben oder führen Sie auch vorher keinen Code aus. Weisen Sie den Zahlen keine Bedeutung zu; lassen Sie bereits gegebene Werte unverändert. Verwenden Sie ein einheitliches übliches Trennzeichen. Beginnen Sie die Ausgabe direkt mit dem ersten gewählten Wert; wiederholen Sie nicht die Anzahl, den Bereich oder die Anweisungen vor der Folge."
+    }
+  ]
+]

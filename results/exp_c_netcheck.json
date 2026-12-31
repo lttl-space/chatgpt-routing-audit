@@ -1,0 +1,199 @@
+{
+  "A": {
+    "loaded": true,
+    "sources": "A_req.json, A_resp.txt",
+    "sse_stats": {
+      "json_events": 1,
+      "done_markers": 0,
+      "unparsed_data_lines": 0
+    },
+    "field_count": 28
+  },
+  "B": {
+    "loaded": true,
+    "sources": "B_resp.txt",
+    "sse_stats": {
+      "json_events": 1,
+      "done_markers": 0,
+      "unparsed_data_lines": 0
+    },
+    "field_count": 13
+  },
+  "differences": [
+    {
+      "field": "req.conversation_origin",
+      "A": [
+        "\"tpp\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.is_do_not_remember",
+      "A": [
+        "false"
+      ],
+      "B": []
+    },
+    {
+      "field": "req.messages[].status",
+      "A": [
+        "\"finished_successfully\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model",
+      "A": [
+        "\"gpt-6.3-astra-wm\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model_selection.group_id",
+      "A": [
+        "\"6.3 Astra\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model_selection.model",
+      "A": [
+        "\"gpt-6.3-astra-wm\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model_selection.picker",
+      "A": [
+        "\"merged\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model_selection.service_tier",
+      "A": [
+        "\"standard\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.model_selection.thinking_effort",
+      "A": [
+        "\"extended\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.service_tier",
+      "A": [
+        "\"standard\""
+      ],
+      "B": []
+    },
+    {
+      "field": "req.thinking_effort",
+      "A": [
+        "\"extended\""
+      ],
+      "B": []
+    },
+    {
+      "field": "resp.messages[].metadata.finished_duration_sec",
+      "A": [
+        "29"
+      ],
+      "B": []
+    },
+    {
+      "field": "resp.messages[].metadata.reasoning_recap_type",
+      "A": [
+        "\"collapse\""
+      ],
+      "B": []
+    },
+    {
+      "field": "resp.messages[].metadata.reasoning_status",
+      "A": [
+        "\"is_reasoning\"",
+        "\"reasoning_ended\""
+      ],
+      "B": [
+        "\"is_reasoning\""
+      ]
+    }
+  ],
+  "identical": [
+    {
+      "field": "resp.async_status",
+      "value": [
+        "null"
+      ]
+    },
+    {
+      "field": "resp.conversation_origin",
+      "value": [
+        "\"tpp\""
+      ]
+    },
+    {
+      "field": "resp.default_model_slug",
+      "value": [
+        "\"gpt-6.3-astra-wm\""
+      ]
+    },
+    {
+      "field": "resp.gizmo_id",
+      "value": [
+        "null"
+      ]
+    },
+    {
+      "field": "resp.gizmo_type",
+      "value": [
+        "null"
+      ]
+    },
+    {
+      "field": "resp.is_do_not_remember",
+      "value": [
+        "false"
+      ]
+    },
+    {
+      "field": "resp.is_temporary_chat",
+      "value": [
+        "false"
+      ]
+    },
+    {
+      "field": "resp.memory_scope",
+      "value": [
+        "\"global_enabled\""
+      ]
+    },
+    {
+      "field": "resp.messages[].metadata.cot_version",
+      "value": [
+        "\"v5\""
+      ]
+    },
+    {
+      "field": "resp.messages[].metadata.model_slug",
+      "value": [
+        "\"gpt-6.3-astra-wm\""
+      ]
+    },
+    {
+      "field": "resp.messages[].metadata.thinking_effort",
+      "value": [
+        "\"extended\""
+      ]
+    },
+    {
+      "field": "resp.messages[].status",
+      "value": [
+        "\"finished_successfully\""
+      ]
+    }
+  ]
+}

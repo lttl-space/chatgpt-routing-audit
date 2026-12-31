@@ -1,0 +1,4 @@
+arm,round,part,numbers_match,default_model_slug,model_slug,resolved_model_slug,thinking_effort
+A,2,3,True,gpt-6.3-astra-wm,gpt-6.3-astra-wm,,extended
+B,2,2,False,gpt-6.3-astra-wm,gpt-6.3-astra-wm,,extended
+B,2,3,True,gpt-6.3-astra-wm,gpt-instant-fallback,gpt-instant-fallback,
